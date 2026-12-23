@@ -2,6 +2,11 @@
 
 **Deterministic Software Engineering**
 
+## Download KERN Code
+
+- [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=kernbot.kern-code)
+- [Open VSX Registry](https://open-vsx.org/extension/kernbot/kern-code)
+
 KERN Code is a software engineering and development platform designed to understand, develop, analyse, test and verify software without relying on large language models (LLMs).
 
 ## Core capabilities
@@ -27,8 +32,6 @@ Its knowledge extends beyond programming to design, engineering, mathematics, al
 - Visual Studio Code
 - Cursor
 - Open VSX-compatible editors
-
-Official distribution links will be published when available.
 
 ## Benchmark Arena
 
